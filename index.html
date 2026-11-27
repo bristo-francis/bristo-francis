@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Matrimonial profile of Bristo Francis, 27, Thiroor, Thrissur, Kerala.">
+<meta name="theme-color" content="#6B1E35">
+<title>Bristo Francis – Matrimonial Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F3F6; --card:#FFFFFF; --ink:#1E2230; --muted:#5E6475; --line:#E4E1E8;
+  --accent:#6B1E35; --accent-2:#9A3B55; --accent-soft:#F5E8EC; --on-accent:#FFFFFF;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+[hidden]{display:none!important}
+
+/* ---------- Top bar ---------- */
+.nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:12px clamp(16px,4vw,48px);padding-top:calc(12px + env(safe-area-inset-top,0px));
+  background:rgba(245,243,246,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{font-family:var(--serif);font-weight:700;font-size:1.35rem;color:var(--accent);text-decoration:none}
+.nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.nav a.link{display:block;padding:6px 14px;border-radius:99px;color:var(--ink);text-decoration:none;font-size:.95rem;font-weight:500;transition:background .25s,color .25s}
+.nav a.link:hover,.nav a.link:focus-visible{background:var(--accent-soft);color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;padding:clamp(40px,8vw,96px) clamp(16px,4vw,48px) clamp(48px,8vw,96px);
+  background:radial-gradient(900px 440px at 92% -10%,#F8CBD8,transparent 60%),radial-gradient(700px 420px at 0% 105%,#FAE3A8,transparent 60%),radial-gradient(600px 400px at 55% 125%,#C6E8E2,transparent 60%),var(--bg)}
+.hero-inner{position:relative;z-index:1;max-width:1040px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.photo-wrap{position:relative;width:clamp(170px,26vw,270px);aspect-ratio:4/5}
+.photo-wrap::before{content:"";position:absolute;inset:-12px;border:1.5px solid var(--accent-2);border-radius:999px 999px 18px 18px;opacity:.35;animation:ring 6s ease-in-out infinite}
+.photo{position:relative;width:100%;height:100%;border-radius:999px 999px 14px 14px;overflow:hidden;background:var(--accent-soft);
+  border:1px solid var(--line);display:grid;place-items:center;box-shadow:0 20px 50px -20px rgba(107,30,53,.35)}
+.photo .mono{font-family:var(--serif);font-weight:700;font-size:clamp(3rem,8vw,5.5rem);color:var(--accent)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,8vw,5.2rem);line-height:1;margin:0 0 12px;color:var(--ink)}
+.hero .place{margin:0;font-size:clamp(1rem,2.2vw,1.2rem);color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:0;list-style:none}
+.chips li{background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:500;padding:6px 16px;border-radius:99px}
+.chips li:nth-child(even){background:var(--card);color:var(--accent);border:1px solid var(--accent-2)}
+
+/* floating petals */
+.petals{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.petals span{position:absolute;bottom:-40px;width:14px;height:18px;background:var(--accent-2);opacity:.14;border-radius:80% 0 80% 0;animation:rise linear infinite}
+.petals span:nth-child(1){left:6%;animation-duration:17s}
+.petals span:nth-child(2){left:20%;animation-duration:23s;animation-delay:-6s;width:10px;height:13px}
+.petals span:nth-child(3){left:38%;animation-duration:19s;animation-delay:-11s}
+.petals span:nth-child(4){left:57%;animation-duration:26s;animation-delay:-3s;width:12px;height:15px}
+.petals span:nth-child(5){left:74%;animation-duration:21s;animation-delay:-14s}
+.petals span:nth-child(6){left:90%;animation-duration:24s;animation-delay:-8s;width:10px;height:13px}
+
+/* ---------- Sections ---------- */
+main{max-width:1040px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 56px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+.card{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,32px);transition:transform .35s ease,box-shadow .35s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(107,30,53,.35)}
+.card.wide{grid-column:1/-1}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.6rem,3.4vw,2rem);margin:0 0 18px;color:var(--accent);display:flex;align-items:center;gap:14px}
+h2::after{content:"";flex:1;height:1px;background:var(--line);transform-origin:left;transform:scaleX(0);transition:transform 1s .3s ease}
+.reveal.in h2::after{transform:scaleX(1)}
+dl{margin:0;display:grid;grid-template-columns:minmax(90px,140px) 1fr;gap:12px 16px}
+dt{color:var(--muted);font-size:.95rem}
+dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+dd small{display:block;color:var(--muted);font-weight:400;font-size:.9rem}
+
+/* ---------- Contact ---------- */
+.contact-list{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:99px;text-decoration:none;font-weight:600;font-size:.98rem;
+  border:1px solid var(--accent);color:var(--accent);background:var(--card);transition:background .25s,color .25s,transform .25s}
+.btn:hover,.btn:focus-visible{background:var(--accent);color:var(--on-accent);transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.contact-note{margin:0 0 16px;color:var(--muted)}
+@media (max-width:480px){.btn{width:100%;justify-content:center}}
+
+/* ---------- Animations ---------- */
+@keyframes rise{from{transform:translateY(0) rotate(0);opacity:0}10%{opacity:.16}to{transform:translateY(-110vh) rotate(260deg);opacity:0}}
+@keyframes ring{0%,100%{transform:scale(1);opacity:.3}50%{transform:scale(1.035);opacity:.55}}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.88)}to{opacity:1;transform:none}}
+.intro .photo-wrap{animation:pop .9s cubic-bezier(.2,.8,.2,1) both}
+.intro h1{animation:up .9s .15s cubic-bezier(.2,.8,.2,1) both}
+.intro .place{animation:up .9s .3s cubic-bezier(.2,.8,.2,1) both}
+.intro .chips li{animation:up .7s both}
+.intro .chips li:nth-child(1){animation-delay:.45s}
+.intro .chips li:nth-child(2){animation-delay:.55s}
+.intro .chips li:nth-child(3){animation-delay:.65s}
+.js .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal:nth-child(2){transition-delay:.1s}
+.js .reveal:nth-child(3){transition-delay:.2s}
+
+/* ---------- Colour decor ---------- */
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#6B1E35,#E58CA5,#E0B04A,#2F9C93)}
+.card>*:not(.deco){position:relative;z-index:1}
+.deco{position:absolute;right:-30px;bottom:-30px;width:200px;height:200px;opacity:.55;pointer-events:none;z-index:0;animation:spin 90s linear infinite}
+.deco.big{width:320px;height:320px;right:-50px;bottom:-80px;opacity:.6}
+.hero-flower{position:absolute;z-index:0;pointer-events:none;opacity:.5;animation:spin 100s linear infinite}
+.hero-flower.f1{width:340px;height:340px;top:-110px;right:-90px}
+.hero-flower.f2{width:240px;height:240px;bottom:-90px;left:-70px;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:720px){.deco{opacity:.35}.deco.big{width:230px;height:230px}.hero-flower.f1{width:240px;height:240px}}
+/* ---------- Footer ---------- */
+footer{text-align:center;color:#fff;font-size:.95rem;padding:30px 16px calc(30px + env(safe-area-inset-bottom,0px));background:linear-gradient(90deg,#6B1E35,#9A3B55 50%,#C4566F)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:720px){
+  .hero-inner{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .chips{justify-content:center}
+  .nav ul{gap:0}
+  .nav a.link{padding:6px 10px;font-size:.9rem}
+}
+@media (max-width:420px){
+  .brand{font-size:1.1rem}
+  dl{grid-template-columns:1fr;gap:2px}
+  dd{margin-bottom:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .reveal{opacity:1;transform:none}
+  h2::after{transform:scaleX(1)}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="flower" viewBox="0 0 100 100"><g fill="var(--p,#E58CA5)"><ellipse cx="50" cy="26" rx="12" ry="22" transform="rotate(0 50 50)"/><ellipse cx="50" cy="26" rx="12" ry="22" transform="rotate(60 50 50)"/><ellipse cx="50" cy="26" rx="12" ry="22" transform="rotate(120 50 50)"/><ellipse cx="50" cy="26" rx="12" ry="22" transform="rotate(180 50 50)"/><ellipse cx="50" cy="26" rx="12" ry="22" transform="rotate(240 50 50)"/><ellipse cx="50" cy="26" rx="12" ry="22" transform="rotate(300 50 50)"/></g><circle cx="50" cy="50" r="9" fill="var(--c,#E0B04A)"/></symbol></defs></svg>
+
+<nav class="nav" aria-label="Page sections">
+  <a class="brand" href="#top">Bristo Francis</a>
+  <ul>
+    <li><a class="link" href="#about">About</a></li>
+    <li><a class="link" href="#family">Family</a></li>
+    <li><a class="link" href="#address">Address</a></li>
+    <li><a class="link contact-link" href="#contact" hidden>Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero intro" id="top">
+  <div class="petals" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <svg class="hero-flower f1" viewBox="0 0 100 100" aria-hidden="true"><use href="#flower" width="100" height="100" style="--p:#E58CA5;--c:#E0B04A"/></svg><svg class="hero-flower f2" viewBox="0 0 100 100" aria-hidden="true"><use href="#flower" width="100" height="100" style="--p:#2F9C93;--c:#F2C14E"/></svg>
+  <div class="hero-inner">
+    <div class="photo-wrap">
+      <div class="photo">
+        <span class="mono">BF</span>
+        <!-- Add your photo as photo.jpg in the same folder; the initials show until then -->
+        <img src="img.jpeg" alt="Bristo Francis" onerror="this.remove()">
+      </div>
+    </div>
+    <div>
+      <h1>Bristo Francis</h1>
+      <p class="place">Thiroor, Thrissur, Kerala</p>
+      <ul class="chips">
+        <li>27 years</li>
+        <li>Roman Catholic</li>
+        <li>Business</li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="grid">
+    <section class="card reveal wide" id="about">
+      <svg class="deco big" viewBox="0 0 200 200" aria-hidden="true"><use href="#flower" x="30" y="30" width="130" height="130" style="--p:#E58CA5;--c:#E0B04A"/><use href="#flower" x="115" y="105" width="80" height="80" style="--p:#F2C14E;--c:#9A3B55"/><use href="#flower" x="5" y="125" width="60" height="60" style="--p:#2F9C93;--c:#FAE3A8"/></svg><h2>Personal details</h2>
+      <dl>
+        <dt>Name</dt><dd>Bristo Francis</dd>
+        <dt>Age</dt><dd>27</dd>
+        <dt>Religion</dt><dd>Christian (Roman Catholic)</dd>
+        <dt>Education</dt><dd>B.A. Economics</dd>
+        <dt>Occupation</dt><dd>Business</dd>
+      </dl>
+    </section>
+
+    <section class="card reveal" id="family">
+      <svg class="deco" viewBox="0 0 200 200" aria-hidden="true"><use href="#flower" x="30" y="30" width="130" height="130" style="--p:#E58CA5;--c:#E0B04A"/><use href="#flower" x="115" y="105" width="80" height="80" style="--p:#F2C14E;--c:#9A3B55"/><use href="#flower" x="5" y="125" width="60" height="60" style="--p:#2F9C93;--c:#FAE3A8"/></svg><h2>Family</h2>
+      <dl>
+        <dt>Father</dt><dd>Francis N I<small>Retired Special Village Officer</small></dd>
+        <dt>Mother</dt><dd>Saritha Francis<small>Homemaker</small></dd>
+        <dt>Siblings</dt><dd>Sanjo Francis<small>Business</small><br>Viya Mariya</dd>
+      </dl>
+    </section>
+
+    <section class="card reveal" id="address">
+      <svg class="deco" viewBox="0 0 200 200" aria-hidden="true"><use href="#flower" x="30" y="30" width="130" height="130" style="--p:#E58CA5;--c:#E0B04A"/><use href="#flower" x="115" y="105" width="80" height="80" style="--p:#F2C14E;--c:#9A3B55"/><use href="#flower" x="5" y="125" width="60" height="60" style="--p:#2F9C93;--c:#FAE3A8"/></svg><h2>Address</h2>
+      <dl>
+        <dt>Residence</dt><dd>Neelamkavil House, East Bazar, Thiroor</dd>
+        <dt>Place</dt><dd>Thiroor, Thrissur</dd>
+      </dl>
+    </section>
+    <section class="card reveal wide" id="contact" hidden>
+      <svg class="deco big" viewBox="0 0 200 200" aria-hidden="true"><use href="#flower" x="30" y="30" width="130" height="130" style="--p:#E58CA5;--c:#E0B04A"/><use href="#flower" x="115" y="105" width="80" height="80" style="--p:#F2C14E;--c:#9A3B55"/><use href="#flower" x="5" y="125" width="60" height="60" style="--p:#2F9C93;--c:#FAE3A8"/></svg><h2>Contact</h2>
+      <p class="contact-note">Interested families can reach out directly.</p>
+      <div class="contact-list">
+        <a class="btn" id="btn-call" href="#" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+          <span id="txt-call">Call</span>
+        </a>
+        <a class="btn" id="btn-wa" href="#" target="_blank" rel="noopener" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3L3 21z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .7a3.5 3.5 0 0 1-1.7-1.7l.7-1-1-2L9 9.5z"/></svg>
+          WhatsApp
+        </a>
+        <a class="btn" id="btn-ig" href="#" target="_blank" rel="noopener" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>
+          <span id="txt-ig">Instagram</span>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>Created By AJ</footer>
+
+<script>
+/* ===== EDIT THESE TWO LINES =====
+   PHONE: country code + number, digits only, e.g. "919876543210"
+   INSTAGRAM: username without @, e.g. "bristo_francis"
+   Leave a value empty ("") to hide that button. */
+var PHONE = "919526702756";
+var INSTAGRAM = "bristo_francis_n";
+
+(function(){
+  var any = false;
+  if (PHONE) {
+    var digits = PHONE.replace(/\D/g, "");
+    var pretty = "+" + digits.slice(0, 2) + " " + digits.slice(2, 7) + " " + digits.slice(7);
+    var call = document.getElementById('btn-call');
+    call.href = "tel:+" + digits; call.hidden = false;
+    document.getElementById('txt-call').textContent = pretty;
+    var wa = document.getElementById('btn-wa');
+    wa.href = "https://wa.me/" + digits; wa.hidden = false;
+    any = true;
+  }
+  if (INSTAGRAM) {
+    var user = INSTAGRAM.replace(/^@/, "");
+    var ig = document.getElementById('btn-ig');
+    ig.href = "https://instagram.com/" + encodeURIComponent(user); ig.hidden = false;
+    document.getElementById('txt-ig').textContent = "@" + user;
+    any = true;
+  }
+  if (any) {
+    document.getElementById('contact').hidden = false;
+    document.querySelector('.contact-link').hidden = false;
+  }
+})();
+
+document.documentElement.classList.add('js');
+(function(){
+  var items=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){items.forEach(function(el){el.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.15});
+  items.forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
